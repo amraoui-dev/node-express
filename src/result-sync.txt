@@ -1,0 +1,4 @@
+here is the two texts in one file:
+Hello sir! this shi is the first file if you cant read the name of this file
+Hello sir! this shi is the second file if you cant read the name of this file
+yes sir
